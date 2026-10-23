@@ -18,9 +18,9 @@
 | [01 — Проект](docs/01-project/) | [Паспорт проекта](docs/01-project/project-charter.md), [заказчики и роли](docs/01-project/stakeholders.md), [глоссарий](docs/01-project/glossary.md), [методология](docs/01-project/methodology.md), [роадмап до конца 2026](docs/01-project/roadmap.md) |
 | [02 — Процессы «как есть»](docs/02-as-is/) | [Обзор процессов и фиксации данных](docs/02-as-is/process-overview.md) |
 | [03 — Исследования](docs/03-research/) | [Анализ конкурентов и аналогов](docs/03-research/competitor-analysis.md) |
-| [04 — Требования](docs/04-requirements/) | [Задача 1: диспетчерская](docs/04-requirements/task-1-dispatch.md), [задача 2: финансы](docs/04-requirements/task-2-finance.md), [роли и доступы](docs/04-requirements/roles-and-access.md), [отчёты](docs/04-requirements/reports.md) |
+| [04 — Требования](docs/04-requirements/) | [Задача 1: диспетчерская](docs/04-requirements/task-1-dispatch.md), [задача 2: финансы](docs/04-requirements/task-2-finance.md), [роли и доступы](docs/04-requirements/roles-and-access.md), [отчёты](docs/04-requirements/reports.md), [требования к архитектуре](docs/04-requirements/architecture.md) |
 | [05 — Модель данных](docs/05-data-model/) | [Справочники и журнал событий](docs/05-data-model/data-model.md) |
-| [06 — Встречи](docs/06-meetings/) | [Первая встреча](docs/06-meetings/first-meeting.md), [подготовка к 22.10.2026](docs/06-meetings/2026-10-22-preparation.md), [материалы встречи 22.10](docs/06-meetings/2026-10-22-site-visit/) |
+| [06 — Встречи](docs/06-meetings/) | [Первая встреча](docs/06-meetings/first-meeting.md), [подготовка к 22.10.2026](docs/06-meetings/2026-10-22-preparation.md), [материалы встречи 22.10](docs/06-meetings/2026-10-22-site-visit/), [итоги 22.10](docs/06-meetings/2026-10-22-site-visit/08-results.md) |
 | [07 — Открытые вопросы](docs/07-open-questions.md) | Что уточнить у заказчика |
 
 ## Правила ведения документации

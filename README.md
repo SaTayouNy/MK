@@ -9,7 +9,8 @@
 
 Дальнейшие этапы — автоматизация отчётов по шаблонам и цифровизация остальных процессов предприятия.
 
-> **Статус:** инициация. Всё описанное основано на первой встрече с заказчиком и **требует согласования**. Предварительные сведения помечены значком ⚠️.
+> **Статус:** инициация. Всё описанное основано на встречах с заказчиком и **требует согласования**. Предварительные сведения помечены значком ⚠️.
+> **Сейчас:** 29.10 ⚠️ — согласуем с заказчиком [предложение по первому этапу](docs/06-meetings/2026-10-22-site-visit/09-proposal.md): ввод без интернета, облачная сводка, остатки, выработка — до 25.12.2026.
 
 ## Навигация
 
@@ -20,7 +21,7 @@
 | [03 — Исследования](docs/03-research/) | [Анализ конкурентов и аналогов](docs/03-research/competitor-analysis.md) |
 | [04 — Требования](docs/04-requirements/) | [Задача 1: диспетчерская](docs/04-requirements/task-1-dispatch.md), [задача 2: финансы](docs/04-requirements/task-2-finance.md), [роли и доступы](docs/04-requirements/roles-and-access.md), [отчёты](docs/04-requirements/reports.md), [требования к архитектуре](docs/04-requirements/architecture.md) |
 | [05 — Модель данных](docs/05-data-model/) | [Справочники и журнал событий](docs/05-data-model/data-model.md) |
-| [06 — Встречи](docs/06-meetings/) | [Первая встреча](docs/06-meetings/first-meeting.md), [подготовка к 22.10.2026](docs/06-meetings/2026-10-22-preparation.md), [материалы встречи 22.10](docs/06-meetings/2026-10-22-site-visit/), [итоги 22.10](docs/06-meetings/2026-10-22-site-visit/08-results.md) |
+| [06 — Встречи](docs/06-meetings/) | [Первая встреча](docs/06-meetings/first-meeting.md), [подготовка к 22.10.2026](docs/06-meetings/2026-10-22-preparation.md), [итоги 22.10](docs/06-meetings/2026-10-22-site-visit/08-results.md), [встреча на карьере 29.10: план и материалы](docs/06-meetings/2026-10-22-site-visit/), [предложение по первому этапу](docs/06-meetings/2026-10-22-site-visit/09-proposal.md), [ТЗ первого этапа](docs/06-meetings/2026-10-22-site-visit/10-technical-spec.md) |
 | [07 — Открытые вопросы](docs/07-open-questions.md) | Что уточнить у заказчика |
 
 ## Правила ведения документации

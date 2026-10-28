@@ -23,6 +23,9 @@
 | [05 — Модель данных](docs/05-data-model/) | [Справочники и журнал событий](docs/05-data-model/data-model.md) |
 | [06 — Встречи](docs/06-meetings/) | [Первая встреча](docs/06-meetings/first-meeting.md), [подготовка к 22.10.2026](docs/06-meetings/2026-10-22-preparation.md), [итоги 22.10](docs/06-meetings/2026-10-22-site-visit/08-results.md), [встреча на карьере 29.10: план и материалы](docs/06-meetings/2026-10-22-site-visit/), [предложение по первому этапу](docs/06-meetings/2026-10-22-site-visit/09-proposal.md), [ТЗ первого этапа](docs/06-meetings/2026-10-22-site-visit/10-technical-spec.md) |
 | [07 — Открытые вопросы](docs/07-open-questions.md) | Что уточнить у заказчика |
+| [08 — Спринты](docs/08-sprints/) | [Бэклог проекта](docs/08-sprints/backlog.md), [спринт 1: план](docs/08-sprints/sprint-01.md), [спринт 0: отчёт](docs/08-sprints/sprint-00.md), [доска задач](https://github.com/users/SaTayouNy/projects/2) |
+| [09 — Команда](docs/09-team/) | [Вход в проект: что прочитать и что написать](docs/09-team/README.md), планы ролей: [Backend](docs/09-team/backend.md), [Frontend/UX](docs/09-team/frontend.md) |
+| [10 — Архитектура](docs/10-architecture/) | [Архитектура решения](docs/10-architecture/README.md) — заполняется в спринте 1 |
 
 ## Правила ведения документации
 

@@ -1,6 +1,7 @@
 # Архитектура решения
 
-> Заполняют Backend и Frontend/UX в спринте 1: [#17](https://github.com/SaTayouNy/MK/issues/17), [#14](https://github.com/SaTayouNy/MK/issues/14), [#24](https://github.com/SaTayouNy/MK/issues/24), [#29](https://github.com/SaTayouNy/MK/issues/29). Утверждаем до 10.11.
+> Заполняет Backend в спринте 1: [#17](https://github.com/SaTayouNy/MK/issues/17) — варианты архитектуры; опора — интеграция весов [#67](https://github.com/SaTayouNy/MK/issues/67), альтернативы и 1С [#63](https://github.com/SaTayouNy/MK/issues/63), справочники [#61](https://github.com/SaTayouNy/MK/issues/61). Итог — до 10.11.
+> После 29.10 исходные условия изменились: интернет в диспетчерской есть, данные приходят из программ весов — см. [итоги 29.10](../06-meetings/2026-10-29-results.md).
 > Требования — [ТЗ, раздел 5](../06-meetings/2026-10-22-site-visit/10-technical-spec.md#5-как-устроена-система) и [требования к архитектуре](../04-requirements/architecture.md). Подсказки курсивом заменить решениями.
 
 ## 1. Компоненты и где они работают

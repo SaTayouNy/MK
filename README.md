@@ -11,6 +11,7 @@
 
 > **Статус:** инициация. Всё описанное основано на встречах с заказчиком и **требует согласования**. Предварительные сведения помечены значком ⚠️.
 > **Сейчас:** встреча 29.10 прошла — [итоги](docs/06-meetings/2026-10-29-results.md). Договор и цену не обсуждали: до ~13.11 идёт исследование процессов и интеграции весов, после него — цена и формат работы. Предложение и ТЗ от 28.10 будут пересобраны.
+> **07.11:** разобраны [документы от 06.11](docs/06-meetings/2026-11-06-documents.md): сменный отчёт ДСУ собирается вручную из протокола весов, до ~20.10 тонны считали по нормативу 23 т/рейс. Реквизиты компании ещё не получены.
 
 ## Навигация
 
@@ -21,7 +22,7 @@
 | [03 — Исследования](docs/03-research/) | [Анализ конкурентов и аналогов](docs/03-research/competitor-analysis.md) |
 | [04 — Требования](docs/04-requirements/) | [Задача 1: диспетчерская](docs/04-requirements/task-1-dispatch.md), [задача 2: финансы](docs/04-requirements/task-2-finance.md), [роли и доступы](docs/04-requirements/roles-and-access.md), [отчёты](docs/04-requirements/reports.md), [требования к архитектуре](docs/04-requirements/architecture.md) |
 | [05 — Модель данных](docs/05-data-model/) | [Справочники и журнал событий](docs/05-data-model/data-model.md) |
-| [06 — Встречи](docs/06-meetings/) | [Первая встреча](docs/06-meetings/first-meeting.md), [подготовка к 22.10.2026](docs/06-meetings/2026-10-22-preparation.md), [итоги 22.10](docs/06-meetings/2026-10-22-site-visit/08-results.md), [встреча на карьере 29.10: план и материалы](docs/06-meetings/2026-10-22-site-visit/), [предложение по первому этапу](docs/06-meetings/2026-10-22-site-visit/09-proposal.md), [ТЗ первого этапа](docs/06-meetings/2026-10-22-site-visit/10-technical-spec.md), [итоги встречи 29.10](docs/06-meetings/2026-10-29-results.md), [документы карьера](docs/06-meetings/2026-10-29-documents.md) |
+| [06 — Встречи](docs/06-meetings/) | [Первая встреча](docs/06-meetings/first-meeting.md), [подготовка к 22.10.2026](docs/06-meetings/2026-10-22-preparation.md), [итоги 22.10](docs/06-meetings/2026-10-22-site-visit/08-results.md), [встреча на карьере 29.10: план и материалы](docs/06-meetings/2026-10-22-site-visit/), [предложение по первому этапу](docs/06-meetings/2026-10-22-site-visit/09-proposal.md), [ТЗ первого этапа](docs/06-meetings/2026-10-22-site-visit/10-technical-spec.md), [итоги встречи 29.10](docs/06-meetings/2026-10-29-results.md), [документы карьера](docs/06-meetings/2026-10-29-documents.md), [документы от 06.11: весы, сменные отчёты ДСУ, выработка](docs/06-meetings/2026-11-06-documents.md) |
 | [07 — Открытые вопросы](docs/07-open-questions.md) | Что уточнить у заказчика |
 | [08 — Спринты](docs/08-sprints/) | [Бэклог проекта](docs/08-sprints/backlog.md), [спринт 1: план](docs/08-sprints/sprint-01.md), [спринт 0: отчёт](docs/08-sprints/sprint-00.md), [доска задач](https://github.com/users/SaTayouNy/projects/2) |
 | [09 — Команда](docs/09-team/) | [Вход в проект: что прочитать и что написать](docs/09-team/README.md), планы ролей: [Backend](docs/09-team/backend.md), [Frontend/UX](docs/09-team/frontend.md) |
